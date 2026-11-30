@@ -42,7 +42,7 @@ The primary objective is to quantify which impact angles produce a viable moon-f
 
 ## Data Interpretation
 
-From the dataset, the strongest moon-seed outcomes appear at intermediate-to-high impact angles, especially near 56°–70°, with the largest moon mass candidates emerging around 65° in the summary tables. Lower-angle cases produce little or no bound moon seed mass.
+From the dataset, the strongest moon-seed outcomes appear at intermediate-to-high impact angles, especially near 56°–70°, with the stable moon mass candidates emerging around 70° in the summary tables. Lower-angle cases produce little or no bound moon seed mass.
 
 Key signal dimensions include:
 
