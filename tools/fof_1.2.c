@@ -1,3 +1,4 @@
+/* Modified by Rabin Prakash Dahal, 15 December 2026: FoF linking-length factor = 1.2. */
 /* Tool for identifying fragments (particles connected by up to a smoothing length) in a miluphcuda output file.
  * Both, ASCII and HDF5 miluphcuda output files are supported, but currently only a constant smoothing length,
  * which is read directly from the miluphcuda output file.

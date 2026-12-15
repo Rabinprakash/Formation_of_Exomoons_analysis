@@ -132,3 +132,10 @@ simulation does not establish numerical convergence.
 
 This research was conducted at the University of Tübingen using
 the BINAC2 high-performance computing infrastructure.
+
+Upstream source:
+https://github.com/christophmschaefer/miluphcuda
+
+The adapted FoF tools use linking-length factors of
+0.8, 1.0 and 1.2. The upstream GPL license is included
+in the tools and simulation_parameters directories.
