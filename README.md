@@ -79,7 +79,6 @@ mass estimation.
 
 Results and figures are available in `results/fof_sensitivity/`.
 
-![FoF sensitivity analysis](results/fof_sensitivity/fof_orbital_sensitivity.png)
 ## Repository Structure
 
 - `scripts/` — Analysis, visualization and SLURM scripts
