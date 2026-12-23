@@ -61,6 +61,25 @@ Final screened moon candidates at 41.67 hours:
 A total of 27 moon candidates satisfy the adopted screening criteria.
 The baseline 65° configuration produces the most massive candidate.
 
+## FoF Sensitivity Analysis
+
+The sensitivity of moon candidate identification and orbital
+properties is investigated for LR65 and HR65 using FoF
+linking-length factors of 0.8, 1.0, and 1.2.
+
+The analysis compares candidate masses, semi-major axes,
+orbital periods, eccentricities, and particle membership
+using the Jaccard index.
+
+All three nominal candidates retain their original particles
+at a linking-length factor of 1.2, with orbital period
+variations below 0.7%. Reducing the factor to 0.8 introduces
+substantial uncertainty in aggregate identification and
+mass estimation.
+
+Results and figures are available in `results/fof_sensitivity/`.
+
+![FoF sensitivity analysis](results/fof_sensitivity/fof_orbital_sensitivity.png)
 ## Repository Structure
 
 - `scripts/` — Analysis, visualization and SLURM scripts
